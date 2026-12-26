@@ -1,7 +1,8 @@
-const CACHE_NAME = "noor-app-v1";
+const CACHE_NAME = "noor-app-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./app-utils.js",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png"
